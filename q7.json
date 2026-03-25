@@ -1,6 +1,7 @@
 {
   "prompt": "A realistic archery range with two targets side by side. On the left target, arrows are scattered widely across the board, showing high randomness. On the right target, arrows are tightly grouped together but far from the center, showing a consistent but incorrect aim. The environment is natural and realistic, no text, no symbols, cinematic lighting, highly detailed.",
   "model": "DALL·E 3",
-  "concept": "bias vs variance",
-  "metaphor": "Scattered arrows represent high variance, while tightly grouped but inaccurate arrows represent high bias."
+  "tradition_name": "Archery Practice Tradition",
+  "tradition_period": "Ancient to modern era",
+  "tradition_approach": "Skill refinement through repeated practice, emphasizing consistency and precision in aiming techniques."
 }
